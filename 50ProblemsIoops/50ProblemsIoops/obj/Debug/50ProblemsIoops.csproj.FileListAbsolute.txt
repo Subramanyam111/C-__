@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\bin\Debug\50ProblemsIoops.exe.config
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\bin\Debug\50ProblemsIoops.exe
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\bin\Debug\50ProblemsIoops.pdb
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\obj\Debug\50ProblemsIoops.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\obj\Debug\50ProblemsIoops.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\obj\Debug\50ProblemsIoops.exe
+C:\Users\admin\Desktop\class\C#__\50ProblemsIoops\50ProblemsIoops\obj\Debug\50ProblemsIoops.pdb

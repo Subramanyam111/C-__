@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\bin\Debug\problem@.exe.config
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\bin\Debug\problem@.exe
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\bin\Debug\problem@.pdb
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\obj\Debug\problem@.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\obj\Debug\problem@.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\obj\Debug\problem@.exe
+C:\Users\admin\Desktop\class\C#__\problem@\problem@\obj\Debug\problem@.pdb

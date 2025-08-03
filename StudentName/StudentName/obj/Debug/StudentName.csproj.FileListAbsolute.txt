@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\bin\Debug\StudentName.exe.config
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\bin\Debug\StudentName.exe
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\bin\Debug\StudentName.pdb
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\obj\Debug\StudentName.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\obj\Debug\StudentName.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\obj\Debug\StudentName.exe
+C:\Users\admin\Desktop\class\C#__\StudentName\StudentName\obj\Debug\StudentName.pdb

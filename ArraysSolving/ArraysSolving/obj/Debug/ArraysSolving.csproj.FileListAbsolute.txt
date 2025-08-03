@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\bin\Debug\ArraysSolving.exe.config
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\bin\Debug\ArraysSolving.exe
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\bin\Debug\ArraysSolving.pdb
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\obj\Debug\ArraysSolving.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\obj\Debug\ArraysSolving.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\obj\Debug\ArraysSolving.exe
+C:\Users\admin\Desktop\class\C#__\ArraysSolving\ArraysSolving\obj\Debug\ArraysSolving.pdb

@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\bin\Debug\ArrayAss.exe.config
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\bin\Debug\ArrayAss.exe
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\bin\Debug\ArrayAss.pdb
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\obj\Debug\ArrayAss.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\obj\Debug\ArrayAss.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\obj\Debug\ArrayAss.exe
+C:\Users\admin\Desktop\class\C#__\ArrayAss\ArrayAss\obj\Debug\ArrayAss.pdb

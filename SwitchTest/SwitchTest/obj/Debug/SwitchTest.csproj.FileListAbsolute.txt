@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\bin\Debug\SwitchTest.exe.config
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\bin\Debug\SwitchTest.exe
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\bin\Debug\SwitchTest.pdb
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\obj\Debug\SwitchTest.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\obj\Debug\SwitchTest.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\obj\Debug\SwitchTest.exe
+C:\Users\admin\Desktop\class\C#__\SwitchTest\SwitchTest\obj\Debug\SwitchTest.pdb

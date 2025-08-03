@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\bin\Debug\ProjectBilling.exe.config
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\bin\Debug\ProjectBilling.exe
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\bin\Debug\ProjectBilling.pdb
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\obj\Debug\ProjectBilling.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\obj\Debug\ProjectBilling.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\obj\Debug\ProjectBilling.exe
+C:\Users\admin\Desktop\class\C#__\ProjectBilling\ProjectBilling\obj\Debug\ProjectBilling.pdb

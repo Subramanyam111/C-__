@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\bin\Debug\ClassMethod.exe.config
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\bin\Debug\ClassMethod.exe
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\bin\Debug\ClassMethod.pdb
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\obj\Debug\ClassMethod.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\obj\Debug\ClassMethod.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\obj\Debug\ClassMethod.exe
+C:\Users\admin\Desktop\class\C#__\ClassMethod\ClassMethod\obj\Debug\ClassMethod.pdb
