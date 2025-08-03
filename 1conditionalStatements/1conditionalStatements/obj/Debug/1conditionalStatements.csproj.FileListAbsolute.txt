@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\obj\Debug\1conditionalStatements.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\obj\Debug\1conditionalStatements.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\bin\Debug\1conditionalStatements.exe.config
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\bin\Debug\1conditionalStatements.exe
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\bin\Debug\1conditionalStatements.pdb
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\obj\Debug\1conditionalStatements.exe
+C:\Users\admin\Desktop\class\C#__\1conditionalStatements\1conditionalStatements\obj\Debug\1conditionalStatements.pdb

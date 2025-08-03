@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\bin\Debug\Newcalculater.exe.config
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\bin\Debug\Newcalculater.exe
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\bin\Debug\Newcalculater.pdb
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\obj\Debug\Newcalculater.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\obj\Debug\Newcalculater.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\obj\Debug\Newcalculater.exe
+C:\Users\admin\Desktop\class\C#__\Newcalculater\Newcalculater\obj\Debug\Newcalculater.pdb

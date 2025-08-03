@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\bin\Debug\BigNumber.exe.config
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\bin\Debug\BigNumber.exe
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\bin\Debug\BigNumber.pdb
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\obj\Debug\BigNumber.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\obj\Debug\BigNumber.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\obj\Debug\BigNumber.exe
+C:\Users\admin\Desktop\class\C#__\BigNumber\BigNumber\obj\Debug\BigNumber.pdb

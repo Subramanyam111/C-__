@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\operator\operator\bin\Debug\@operator.exe.config
+C:\Users\admin\Desktop\class\C#__\operator\operator\bin\Debug\@operator.exe
+C:\Users\admin\Desktop\class\C#__\operator\operator\bin\Debug\@operator.pdb
+C:\Users\admin\Desktop\class\C#__\operator\operator\obj\Debug\operator.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\operator\operator\obj\Debug\operator.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\operator\operator\obj\Debug\@operator.exe
+C:\Users\admin\Desktop\class\C#__\operator\operator\obj\Debug\@operator.pdb

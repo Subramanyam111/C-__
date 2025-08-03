@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\bin\Debug\Numbercheck.exe.config
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\bin\Debug\Numbercheck.exe
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\bin\Debug\Numbercheck.pdb
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\obj\Debug\Numbercheck.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\obj\Debug\Numbercheck.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\obj\Debug\Numbercheck.exe
+C:\Users\admin\Desktop\class\C#__\Numbercheck\Numbercheck\obj\Debug\Numbercheck.pdb

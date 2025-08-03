@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\bin\Debug\temperature.exe.config
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\bin\Debug\temperature.exe
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\bin\Debug\temperature.pdb
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\obj\Debug\temperature.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\obj\Debug\temperature.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\obj\Debug\temperature.exe
+C:\Users\admin\Desktop\class\C#__\temperature\temperature\obj\Debug\temperature.pdb

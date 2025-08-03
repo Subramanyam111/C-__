@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\bin\Debug\calculater1.exe.config
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\bin\Debug\calculater1.exe
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\bin\Debug\calculater1.pdb
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\obj\Debug\calculater1.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\obj\Debug\calculater1.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\obj\Debug\calculater1.exe
+C:\Users\admin\Desktop\class\C#__\calculater1\calculater1\obj\Debug\calculater1.pdb

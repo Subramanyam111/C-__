@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\bin\Debug\classGrades.exe.config
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\bin\Debug\classGrades.exe
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\bin\Debug\classGrades.pdb
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\obj\Debug\classGrades.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\obj\Debug\classGrades.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\obj\Debug\classGrades.exe
+C:\Users\admin\Desktop\class\C#__\classGrades\classGrades\obj\Debug\classGrades.pdb

@@ -1,0 +1,6 @@
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\obj\Debug\1Preactice.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\admin\Desktop\class\C#__\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

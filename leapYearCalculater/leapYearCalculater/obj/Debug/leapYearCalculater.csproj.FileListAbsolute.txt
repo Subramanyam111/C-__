@@ -1,0 +1,6 @@
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\bin\Debug\leapYearCalculater.exe.config
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\bin\Debug\leapYearCalculater.exe
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\bin\Debug\leapYearCalculater.pdb
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\obj\Debug\leapYearCalculater.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\obj\Debug\leapYearCalculater.exe
+C:\Users\admin\Desktop\class\C#__\leapYearCalculater\leapYearCalculater\obj\Debug\leapYearCalculater.pdb

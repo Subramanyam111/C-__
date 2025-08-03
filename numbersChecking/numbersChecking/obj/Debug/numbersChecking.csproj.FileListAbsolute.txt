@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\bin\Debug\numbersChecking.exe.config
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\bin\Debug\numbersChecking.exe
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\bin\Debug\numbersChecking.pdb
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\obj\Debug\numbersChecking.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\obj\Debug\numbersChecking.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\obj\Debug\numbersChecking.exe
+C:\Users\admin\Desktop\class\C#__\numbersChecking\numbersChecking\obj\Debug\numbersChecking.pdb

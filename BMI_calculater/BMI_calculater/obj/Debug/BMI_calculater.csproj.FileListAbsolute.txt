@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\bin\Debug\BMI_calculater.exe.config
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\bin\Debug\BMI_calculater.exe
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\bin\Debug\BMI_calculater.pdb
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\obj\Debug\BMI_calculater.csprojAssemblyReference.cache
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\obj\Debug\BMI_calculater.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\obj\Debug\BMI_calculater.exe
+C:\Users\admin\Desktop\class\C#__\BMI_calculater\BMI_calculater\obj\Debug\BMI_calculater.pdb
